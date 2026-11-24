@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T05:31:19.501Z",
+  "generated_at": "2026-11-24T10:58:49.070Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -1571,6 +1571,19 @@
       "last_pushed_at": "2026-11-22T05:31:19.145Z",
       "language": "python",
       "lines": 61
+    },
+    "problem:1282": {
+      "kind": "problem",
+      "id": "1282",
+      "title": "Tensor Puzzle: Bincount by Scatter-Add",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1282",
+      "path": "problems/1282-tensor-puzzle-bincount-by-scatter-add",
+      "first_solved_at": "2026-11-24T10:58:45.996Z",
+      "last_pushed_at": "2026-11-24T10:58:45.996Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
