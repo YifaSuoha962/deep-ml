@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T07:35:48.396Z",
+  "generated_at": "2026-11-28T05:58:11.276Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -1597,6 +1597,19 @@
       "last_pushed_at": "2026-11-25T07:35:43.863Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:1982": {
+      "kind": "problem",
+      "id": "1982",
+      "title": "Quantile Balancing: Solve for the Per-Expert Bias from Score Quantiles, Average, Smooth and Re-Center",
+      "difficulty": "hard",
+      "category": "Mixture of Experts",
+      "url": "https://www.deep-ml.com/problems/1982",
+      "path": "problems/1982-quantile-balancing-solve-for-the-per-expert-bias-from-score-quantiles-average-smooth-and-re-center",
+      "first_solved_at": "2026-11-28T05:58:10.579Z",
+      "last_pushed_at": "2026-11-28T05:58:10.579Z",
+      "language": "python",
+      "lines": 70
     }
   }
 }
