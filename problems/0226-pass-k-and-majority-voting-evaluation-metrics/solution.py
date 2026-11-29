@@ -28,6 +28,7 @@ def pass_at_k(n: int, c: int, k: int) -> float:
     if not 1 <= k <= n or not 0 <= c <= n:
         raise ValueError("Expected 1 <= k <= n and 0 <= c <= n")
 
+    # 不可能出现一次所有答案全错的情况，即每次抽样必有正确答案
     wrong = n - c
     if wrong < k:
         return 1.0
