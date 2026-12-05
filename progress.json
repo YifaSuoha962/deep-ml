@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:59:45.673Z",
+  "generated_at": "2026-12-05T11:26:59.115Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -1649,6 +1649,19 @@
       "last_pushed_at": "2026-12-02T01:59:43.043Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:2776": {
+      "kind": "problem",
+      "id": "2776",
+      "title": "The InfoNCE Critic Loss of Contrastive RL",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/2776",
+      "path": "problems/2776-the-infonce-critic-loss-of-contrastive-rl",
+      "first_solved_at": "2026-12-05T11:26:59.793Z",
+      "last_pushed_at": "2026-12-05T11:26:59.793Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
