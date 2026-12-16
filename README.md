@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**128** solved · 122 problems · 5 labs · 1 math · 0 intuition
+**129** solved · 122 problems · 5 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -150,6 +150,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-10-23 | [solution](math/0007-vector-operations) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-16 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 
 ---
 
